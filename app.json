@@ -1,0 +1,33 @@
+{
+  "id": "webhook-tester",
+  "recipe": "webhook-tester-v1",
+  "version": "2.3.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-webhook-tester#readme",
+  "official": "https://github.com/tarampampam/webhook-tester",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Webhook Tester",
+      "auth": "Anton Novojilov and contributors",
+      "descript": "Capture and inspect HTTP webhook requests in short-lived development sessions.",
+      "important": "Uses NAS loopback port 19237. Test sessions and captured requests are held in memory.",
+      "release_note": "First TOS release with the local webhook capture UI and API."
+    },
+    "zh-cn": {
+      "name": "Webhook Tester",
+      "auth": "Anton Novojilov 与贡献者",
+      "descript": "在开发测试会话中接收和检查 HTTP Webhook 请求。",
+      "important": "使用 NAS 本机回环端口 19237。测试会话与所捕获的请求保存在内存中。",
+      "release_note": "首次发布 TOS 版本，提供本地 Webhook 捕获界面和 API。"
+    },
+    "zh-hk": {
+      "name": "Webhook Tester",
+      "auth": "Anton Novojilov 與貢獻者",
+      "descript": "在開發測試工作階段中接收及檢查 HTTP Webhook 請求。",
+      "important": "使用 NAS 本機迴環連接埠 19237。測試工作階段與擷取的請求保存在記憶體中。",
+      "release_note": "首次發佈 TOS 版本，提供本機 Webhook 擷取介面及 API。"
+    }
+  }
+}
